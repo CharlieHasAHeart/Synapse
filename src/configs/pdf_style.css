@@ -1,0 +1,133 @@
+/* ==========================================================================
+   Synapse 视频分析报告 - 专业PDF样式表
+   ========================================================================== */
+
+/* --- 全局与页面布局 --- */
+body {
+    /* 字体: 优先使用系统UI字体，确保跨平台观感一致，并为中文字体提供优秀的回退选项 */
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei";
+    
+    /* 行间距: 1.7倍行距提供了优秀的阅读舒适度 */
+    line-height: 1.7;
+    
+    /* 文本颜色: 深灰色(#333)比纯黑(#000)更柔和，减轻视觉疲劳 */
+    color: #333333;
+
+    /* 页面背景: 非常浅的灰色，比纯白背景更显质感 */
+    background-color: #fcfcfc;
+
+    /* 内容布局: 限制最大宽度并居中，形成专业报告的版式 */
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 30px 40px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+/* --- 标题层级 --- */
+h1, h2, h3, h4, h5, h6 {
+    /* 主题色: 使用沉稳的深蓝色作为标题颜色，增加专业感 */
+    color: #005a9c;
+    
+    /* 间距: 增加标题与上方内容的间距，使段落结构更清晰 */
+    margin-top: 2em;
+    margin-bottom: 1em;
+    
+    /* 边框: 使用底部边框来分隔章节，是报告的经典样式 */
+    padding-bottom: 0.5em;
+    border-bottom: 1px solid #dddddd;
+    
+    font-weight: 600;
+}
+
+h1 { font-size: 2.2em; border-bottom-width: 2px; }
+h2 { font-size: 1.8em; }
+h3 { font-size: 1.4em; }
+
+/* --- 基础文本元素 --- */
+p {
+    margin-bottom: 1.2em;
+}
+
+a {
+    color: #0077cc;
+    text-decoration: none;
+}
+a:hover {
+    text-decoration: underline;
+}
+
+strong {
+    font-weight: 600;
+}
+
+/* --- 列表样式 --- */
+ul, ol {
+    padding-left: 2em;
+    margin-bottom: 1.2em;
+}
+
+/* --- 代码块样式 --- */
+/* 内联代码 (inline code) */
+code {
+    background-color: #f0f0f0;
+    color: #c7254e; /* 使用醒目的红色系来突出代码 */
+    padding: 0.2em 0.4em;
+    margin: 0;
+    font-size: 85%;
+    border-radius: 4px;
+    font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, Courier, monospace;
+}
+
+/* 代码块 (fenced code block) */
+pre {
+    background-color: #f6f8fa; /* GitHub风格的浅灰色背景 */
+    padding: 16px;
+    overflow: auto;
+    border-radius: 6px;
+    border: 1px solid #e0e0e0;
+    line-height: 1.45;
+    font-size: 85%;
+}
+
+pre code {
+    /* 重置代码块内部的内联代码样式，使其与代码块融为一体 */
+    padding: 0;
+    margin: 0;
+    background-color: transparent;
+    color: inherit;
+    border-radius: 0;
+}
+
+/* --- 引用块样式 --- */
+blockquote {
+    padding: 0 1em;
+    color: #666666;
+    border-left: 0.25em solid #dfe2e5;
+    margin: 0 0 1.2em 0;
+}
+
+/* --- 表格样式 --- */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 1.2em;
+    display: block;
+    overflow: auto; /* 保证宽表格可以滚动 */
+}
+
+th, td {
+    padding: 10px 15px;
+    border: 1px solid #dddddd;
+}
+
+th {
+    font-weight: 600;
+    background-color: #f9f9f9;
+}
+
+/* 表格斑马线样式，提升可读性 */
+tbody tr:nth-child(odd) {
+    background-color: #fdfdfd;
+}

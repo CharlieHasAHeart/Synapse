@@ -1,0 +1,23 @@
+[project]
+name = "synapse"
+version = "2.0.0" # 大版本升级，代表架构重构
+description = "An intelligent, stateful video analysis agent built with LangGraph."
+requires-python = ">=3.11"
+dependencies = [
+    "python-dotenv",
+    "dashscope",
+    "oss2",
+    "ffmpeg-python",
+    "requests",
+    "scenedetect[opencv]",
+    "markdown2",
+    "playwright",
+    "langgraph",          
+    "langchain_core",     
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
